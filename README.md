@@ -1,3 +1,5 @@
+
+
 # ChatApp-Swift-And-Firebase
 Demo chat app using firebase backend
 
@@ -6,7 +8,7 @@ Demo chat app using firebase backend
 
 It my fun learning project . Its about a chat app backend supported by Firebase . Here i have completed user registration . User Log in. End to end real time message sending . Video and Image sharing.
  
-# Techincal specification
+# Technical specification
 
 Xcode 9 , Swift 4.0 , Firebase 4.0.2 
 
